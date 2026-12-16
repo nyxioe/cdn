@@ -92,6 +92,8 @@ const TARGETS = [
   { name: "Medianova", type: "ping", url: "https://www.medianova.com/favicon.ico" },
   { name: "OVH CDN", type: "ping", url: "https://www.ovhcloud.com/favicon.ico" },
   { name: "Google Cloud CDN", type: "ping", url: "https://www.gstatic.com/favicon.ico" },
+  { name: "Melbicom", type: "ping", url: "https://www.melbicom.net/favicon.ico" },
+  { name: "Virtuozzo (CDN.net)", type: "ping", url: "https://debug.onappcdn.com/favicon.ico" },
 ];
 
 const grid = document.getElementById("grid");
